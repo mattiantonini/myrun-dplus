@@ -53,7 +53,14 @@ Without a GPX: append the entry to `races.json` by hand, with `location.lat/lon`
 
 - **FIT files are not supported.** `new-race.mjs` reads GPX only. Ask for a Strava "Export GPX" (activity page on strava.com, ⋯ menu; only the activity's owner sees it, and exports from other accounts may have no timestamps). If only a FIT file exists, convert it to GPX first, keeping position, altitude, time and `gpxtpx:hr`, or add FIT import to the script with tests.
 - **Check the track is the race.** Compare the GPX's first timestamp with the race date before using it: a file once turned out to be a training run from months earlier. A GPX without timestamps still works (map, profile, GPS stats), but the race page then has no splits, clock times or moving time.
-- **Finding official results.** Italian trail races are often timed by iRunning: `www.irunning.it/gara.php?id=<id>`, one id per course (the other courses of the same event may be on neighbouring ids). `cla_pdf.php?id=<id>&man_id=<man>` (the link is on the race page) gives the overall results PDF. Read it with `pdftotext -layout`, then compute the gender rank (by the category's first letter) and category rank yourself. `overallTotal` is the number of finishers. Official distance and D+ usually come from the organiser's website. If a host is blocked, propose adding it to the environment.
+- **Finding official results.** Results can come from many portals: timing companies such as iRunning or Datasport, ITRA and UTMB, or the organiser's own site. Use the link the user gives; otherwise search for the race name and year. Whatever the source:
+  - Prefer the full results list (often a PDF or CSV export) over a winners page, so you can count totals. `pdftotext -layout` reads PDFs.
+  - `overallTotal` is the number of finishers. If the source gives no gender or category rank, compute it from the list (gender often from the category's first letter).
+  - Use the source's category name as written.
+  - ITRA and UTMB pages may also give `itraPoints`, `itraScore`, `utmbIndex` and `utmbStones`.
+  - Official distance and D+ usually come from the organiser's website.
+  - If a host is blocked, propose adding it to the environment.
+  - iRunning specifics: `www.irunning.it/gara.php?id=<id>`, one id per course (other courses of the same event may be on neighbouring ids); the overall PDF is `cla_pdf.php?id=<id>&man_id=<man>`, linked from the race page.
 - **Course naming.** Use the organiser's course name in `course` (e.g. "Short Trail") and the distance the athlete or organiser confirms. Never rename an existing race `id` or `event`, because links depend on them.
 - **Athletes shown under an alias** (e.g. `af86`, displayed as "AF86"): never put their real name anywhere in `data/`, and leave out `links.results` when the results page shows the real name.
 - **Different courses are different events.** Runners on the 12K and 25K of the same day get different `event` keys.
