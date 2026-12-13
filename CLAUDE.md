@@ -49,6 +49,16 @@ Then fill in `athlete.json`. `<id>` is a kebab-case slug such as `mario-rossi`.
 
 Without a GPX: append the entry to `races.json` by hand, with `location.lat/lon` if known.
 
+### Lessons from earlier races
+
+- **FIT files are not supported.** `new-race.mjs` reads GPX only. Ask for a Strava "Export GPX" (activity page on strava.com, ⋯ menu; only the activity's owner sees it, and exports from other accounts may have no timestamps). If only a FIT file exists, convert it to GPX first, keeping position, altitude, time and `gpxtpx:hr`, or add FIT import to the script with tests.
+- **Check the track is the race.** Compare the GPX's first timestamp with the race date before using it: a file once turned out to be a training run from months earlier. A GPX without timestamps still works (map, profile, GPS stats), but the race page then has no splits, clock times or moving time.
+- **Finding official results.** Italian trail races are often timed by iRunning: `www.irunning.it/gara.php?id=<id>`, one id per course (the other courses of the same event may be on neighbouring ids). `cla_pdf.php?id=<id>&man_id=<man>` (the link is on the race page) gives the overall results PDF. Read it with `pdftotext -layout`, then compute the gender rank (by the category's first letter) and category rank yourself. `overallTotal` is the number of finishers. Official distance and D+ usually come from the organiser's website. If a host is blocked, propose adding it to the environment.
+- **Course naming.** Use the organiser's course name in `course` (e.g. "Short Trail") and the distance the athlete or organiser confirms. Never rename an existing race `id` or `event`, because links depend on them.
+- **Athletes shown under an alias** (e.g. `af86`, displayed as "AF86"): never put their real name anywhere in `data/`, and leave out `links.results` when the results page shows the real name.
+- **Different courses are different events.** Runners on the 12K and 25K of the same day get different `event` keys.
+- **After publishing**, the live site can take up to 10 minutes to show new data in a browser that already loaded it (GitHub Pages caching). A forced reload shows it at once.
+
 ## Working on the code
 
 - Serve locally with `python3 -m http.server 8000` (`file://` cannot `fetch()`).
