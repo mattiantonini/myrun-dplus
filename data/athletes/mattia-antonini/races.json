@@ -4,7 +4,7 @@
     "event": "winter-tarsogno-trail-12k-2026",
     "name": "Winter Tarsogno Trail",
     "edition": 2026,
-    "course": "12K",
+    "course": "Short Trail",
     "date": "2026-11-08",
     "startTime": "2026-11-08T09:30:21+01:00",
     "location": {
@@ -14,7 +14,7 @@
       "lat": 44.4482,
       "lon": 9.62399
     },
-    "distanceKm": 12,
+    "distanceKm": 10.6,
     "elevationGainM": 508,
     "elevationLossM": 507,
     "status": "finished",
