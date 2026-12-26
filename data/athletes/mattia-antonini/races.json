@@ -34,5 +34,37 @@
       "strava": "https://www.strava.com/activities/20905950995"
     },
     "gpx": "gpx/2026-winter-tarsogno-trail-12k.gpx"
+  },
+  {
+    "id": "2026-garda-trentino-xmas-trail-xs-15k",
+    "event": "garda-trentino-xmas-trail-xs-15k-2026",
+    "name": "Garda Trentino Xmas Trail",
+    "edition": 2026,
+    "course": "XS",
+    "date": "2026-12-12",
+    "startTime": "2026-12-12T10:00:00+01:00",
+    "location": {
+      "place": "Torbole, Nago-Torbole (TN)",
+      "region": "Trentino-Alto Adige",
+      "country": "IT",
+      "lat": 45.87397,
+      "lon": 10.86675
+    },
+    "distanceKm": 15,
+    "elevationGainM": 468,
+    "status": "finished",
+    "time": "01:55:31",
+    "ranking": {
+      "overall": 366,
+      "overallTotal": 470,
+      "gender": 248,
+      "genderTotal": 288
+    },
+    "bib": "1433",
+    "links": {
+      "results": "https://datasport.com/it/gara/garda-trentino-xmas-trail-2026/participant/antonini-mattia",
+      "strava": "https://www.strava.com/activities/21318845269"
+    },
+    "gpx": "gpx/2026-garda-trentino-xmas-trail-xs-15k.gpx"
   }
 ]

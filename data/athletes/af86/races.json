@@ -28,5 +28,33 @@
     },
     "bib": "184",
     "gpx": "gpx/2026-winter-tarsogno-trail-25k.gpx"
+  },
+  {
+    "id": "2026-garda-trentino-xmas-trail-xs-15k",
+    "event": "garda-trentino-xmas-trail-xs-15k-2026",
+    "name": "Garda Trentino Xmas Trail",
+    "edition": 2026,
+    "course": "XS",
+    "date": "2026-12-12",
+    "startTime": "2026-12-12T10:00:00+01:00",
+    "location": {
+      "place": "Torbole, Nago-Torbole (TN)",
+      "region": "Trentino-Alto Adige",
+      "country": "IT",
+      "lat": 45.87398,
+      "lon": 10.8668
+    },
+    "distanceKm": 15,
+    "elevationGainM": 468,
+    "status": "finished",
+    "time": "01:55:30",
+    "ranking": {
+      "overall": 365,
+      "overallTotal": 470,
+      "gender": 118,
+      "genderTotal": 182
+    },
+    "bib": "1432",
+    "gpx": "gpx/2026-garda-trentino-xmas-trail-xs-15k.gpx"
   }
 ]
