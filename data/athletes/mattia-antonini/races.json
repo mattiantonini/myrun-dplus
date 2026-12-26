@@ -51,6 +51,8 @@
       "lon": 10.86675
     },
     "distanceKm": 15,
+    "elevationGainM": 461,
+    "elevationLossM": 463,
     "status": "finished",
     "time": "01:55:31",
     "ranking": {

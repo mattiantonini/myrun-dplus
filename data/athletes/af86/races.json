@@ -46,6 +46,7 @@
     },
     "distanceKm": 15,
     "elevationGainM": 468,
+    "elevationLossM": 464,
     "status": "finished",
     "time": "01:55:30",
     "ranking": {
