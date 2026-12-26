@@ -45,11 +45,11 @@
       "lon": 10.8668
     },
     "distanceKm": 15,
-    "elevationGainM": 468,
-    "elevationLossM": 464,
+    "elevationGainM": 750,
     "status": "finished",
     "time": "01:55:30",
     "ranking": {
+      "overall": 365,
       "overallTotal": 470,
       "gender": 118,
       "genderTotal": 182
